@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мир Пионов | Итоговая работа</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Подключаем красивые шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="logo">PeonyGarden</div>
+        <ul class="nav-links">
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#catalog">Каталог</a></li>
+            <li><a href="#care">Уход</a></li>
+        </ul>
+    </nav>
+
+    <!-- Главный баннер -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Эстетика ваших садов</h1>
+            <p>Коллекция лучших сортов пионов с доставкой и советами по выращиванию.</p>
+            <a href="#catalog" class="btn-main">Смотреть коллекцию</a>
+        </div>
+    </header>
+
+    <!-- Секция с фильтрами (Логика для JS) -->
+    <section id="catalog" class="catalog">
+        <h2 class="section-title">Наши сорта</h2>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">Все</button>
+            <button class="filter-btn" data-category="pink">Розовые</button>
+            <button class="filter-btn" data-category="white">Белые</button>
+        </div>
+
+        <div class="flower-grid">
+            <!-- Карточка 1 -->
+            <div class="flower-card pink">
+                <div class="img-container">
+                    <img src="watermarked_img_8310305122878639093.png" alt="Сара Бернар">
+                </div>
+                <div class="card-info">
+                    <h3>Сара Бернар</h3>
+                    <p>Классический нежно-розовый сорт.</p>
+                    <span class="price">1 200 ₸</span>
+                </div>
+            </div>
+
+            <!-- Карточка 2 -->
+            <div class="flower-card white">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1561047029-3000c68339ca?q=80&w=500" alt="Белый пион">
+                </div>
+                <div class="card-info">
+                    <h3>Дюшес де Немур</h3>
+                    <p>Белоснежный с тонким ароматом.</p>
+                    <span class="price">1 500 ₸</span>
+                </div>
+            </div>
+
+            <!-- Карточка 3 (Снова твоя картинка для примера) -->
+            <div class="flower-card pink">
+                <div class="img-container">
+                    <img src="watermarked_img_8310305122878639093.png" alt="Пион">
+                </div>
+                <div class="card-info">
+                    <h3>Корал Шарм</h3>
+                    <p>Меняет цвет в процессе цветения.</p>
+                    <span class="price">1 800 ₸</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Проект выполнила Элина. Все права защищены.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <section id="toots"
+    class="toots-section">
+    <div class="container">
+        <!-- Блок таймера -->
+         <div class="tool-cardpomodo">
+            <h2>Pomodo таймер</h2>
+         <div class="timer-display" id="timer">25:00</div>
+         <div class="timer-controls">
+            <button id="startBtn">Start</button>
+            <button id="resetBtn">Сбросы</button>
+         </div>
+         <p class="recommendation" id="timerAdvice">Готовы ли вы поработать?</p>
+         </div>
+
+         <!--Блок Калькулятора-->
+         <div class="tool-cardcalculator">
+            <h2>Калькулятор продуктивности</h2>
+            <div class="input-group">
+                <label>Сделано дел:</label>
+                <input type="number" id="tasksDone" placeholder="0">
+            </div>
+            <div class="input-group">
+                <label>Часов потраченно:</label>
+                <input type="number" id="hoursSpent" placeholder="0">
+            </div>
+            <button id="calcBtn">Рассчитать</button>
+            <div class="result" id="calcResult">Результат:0%</div>
+
+            <!-- Категории результата -->
+             <div class="categories">
+                <span id="cat-low" class="badge">Низкая</span>
+                <span id="cat-high" class="badge">Высокая</span>
+             </div>
+         </div>
+    </div>
+    <section id="contacts" class="contact-section">
+    <div class="container">
+        <h2 class="section-title">Свяжитесь с нами</h2>
+        <div class="contact-wrapper">
+            
+            <!-- Информационный блок -->
+            <div class="contact-info">
+                <h3>Наши контакты</h3>
+                <p>Если у вас есть вопросы по уходу за пионами или заказу, пишите нам:</p>
+                <ul class="contact-list">
+                    <li>📍 Казахстан, ваш город</li>
+                    <li>📞 +7 (7xx) xxx-xx-xx</li>
+                    <li>✉️ hello@peonygarden.kz</li>
+                </ul>
+            </div>
+
+            <!-- Форма обратной связи -->
+            <form id="contactForm" class="contact-form">
+                <input type="text" id="userName" placeholder="Ваше имя" required>
+                <input type="email" id="userEmail" placeholder="Ваш Email" required>
+                <textarea id="userMessage" placeholder="Ваше сообщение" rows="5" required></textarea>
+                <button type="submit" class="btn-main">Отправить</button>
+                <p id="formStatus" class="form-status"></p>
+            </form>
+
+        </div>
+    </div>
+</section>
+</section>
+<section id="order-service" class="order-section">
+    <div class="container">
+        <h2 class="section-title">Заказать Кофе и Цветы</h2>
+        <p class="section-subtitle">Создайте идеальный момент: выберите напиток и букет пионов</p>
+        
+        <div class="order-container">
+            <!-- Выбор кофе -->
+            <div class="order-block">
+                <h3>1. Выберите кофе</h3>
+                <select id="coffeeSelect" class="styled-input">
+                    <option value="0">Без кофе</option>
+                    <option value="1200">Капучино — 1 200 ₸</option>
+                    <option value="1400">Латте Макиато — 1 400 ₸</option>
+                    <option value="1000">Американо — 1 000 ₸</option>
+                </select>
+            </div>
+
+            <!-- Выбор букета -->
+            <div class="order-block">
+                <h3>2. Выберите пионы</h3>
+                <select id="flowerSelect" class="styled-input">
+                    <option value="0">Только кофе</option>
+                    <option value="5000">Букет "Нежность" (3 шт) — 5 000 ₸</option>
+                    <option value="8500">Букет "Сара Бернар" (5 шт) — 8 500 ₸</option>
+                    <option value="15000">Премиум микс (9 шт) — 15 000 ₸</option>
+                </select>
+            </div>
+
+            <!-- Текст открытки -->
+            <div class="order-block full-width">
+                <h3>3. Текст для открытки</h3>
+                <textarea id="cardText" placeholder="Напишите теплые слова здесь..." maxlength="150"></textarea>
+                <div class="char-count">Осталось символов: <span id="chars">150</span></div>
+            </div>
+
+            <!-- Итог -->
+            <div class="order-total">
+                <h3>Итого к оплате: <span id="totalSum">0</span> ₸</h3>
+                <button id="orderBtn" class="btn-main">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="order-service" class="order-section">
+    <div class="container">
+        <h2 class="section-title">Заказать Кофе и Цветы</h2>
+        <p class="section-subtitle">Создайте идеальный момент: выберите напиток и букет пионов</p>
+        
+        <div class="order-container">
+            <!-- Выбор кофе -->
+            <div class="order-block">
+                <h3>1. Выберите кофе</h3>
+                <select id="coffeeSelect" class="styled-input">
+                    <option value="0">Без кофе</option>
+                    <option value="1200">Капучино — 1 200 ₸</option>
+                    <option value="1400">Латте Макиато — 1 400 ₸</option>
+                    <option value="1000">Американо — 1 000 ₸</option>
+                </select>
+            </div>
+
+            <!-- Выбор букета -->
+            <div class="order-block">
+                <h3>2. Выберите пионы</h3>
+                <select id="flowerSelect" class="styled-input">
+                    <option value="0">Только кофе</option>
+                    <option value="5000">Букет "Нежность" (3 шт) — 5 000 ₸</option>
+                    <option value="8500">Букет "Сара Бернар" (5 шт) — 8 500 ₸</option>
+                    <option value="15000">Премиум микс (9 шт) — 15 000 ₸</option>
+                </select>
+            </div>
+
+            <!-- Текст открытки -->
+            <div class="order-block full-width">
+                <h3>3. Текст для открытки</h3>
+                <textarea id="cardText" placeholder="Напишите теплые слова здесь..." maxlength="150"></textarea>
+                <div class="char-count">Осталось символов: <span id="chars">150</span></div>
+            </div>
+
+            <!-- Итог -->
+            <div class="order-total">
+                <h3>Итого к оплате: <span id="totalSum">0</span> ₸</h3>
+                <button id="orderBtn" class="btn-main">Оформить заказ</button>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- Ищи этот блок в index.html -->
+<div class="flower-card pink">
+    <div class="img-container">
+        <!-- ВМЕСТО "watermarked_img_..." ПИШИ НАЗВАНИЕ СВОЕГО ФАЙЛА -->
+        <img src="Снимок экрана 2026-05-12 203550.png" alt="Сара Бернар">
+    </div>
+    <div class="card-info">
+        <h3>Сара Бернар</h3>
+        <!-- ... -->
+    </div>
+</div>
+</body>
+</html>
